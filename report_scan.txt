@@ -1,0 +1,17 @@
+=== Unity GUID 迁移扫描报告 ===
+扫描根目录 : C:\Users\shizhb\WorkBuddy\2026-08-11-18-20-25\guid_migration_tool\test_project\Assets
+扫描文件数 : 12
+旧 GUID 总数 : 7
+  - 有 .meta 定义 : 6
+  - 仅被引用(孤儿) : 1
+重复定义(DUPLICATE_DEF) : 1
+新 GUID 唯一 : True
+新 GUID 与现有32-hex冲突 : False
+匹配模式 OLD_GUID_PATTERN = [A-Za-z0-9+/]{41}
+(若检测到的旧 GUID 数量与预期不符，请先用真实 .meta 校准该模式)
+--- 重复定义清单(需人工去重) ---
+  r1pFEFJ1N3C3htUuoykQbwMqgJrpkk2ztYSTQgNhz -> 2 个 .meta: ['test_project/Assets\\D\\Dup1.prefab.meta', 'test_project/Assets\\D\\Dup2.prefab.meta']
+--- 孤儿 GUID 清单(必须恢复对应 .meta) ---
+  5AV6+SC5EGFvVE9r/tcpTWfLfKfZCfTOWSOopjA9w 被引用 1 处: ['test_project/Assets\\E\\Orphan.asset']
+
+映射表已写入: C:\Users\shizhb\WorkBuddy\2026-08-11-18-20-25\guid_migration_tool\mapping.json

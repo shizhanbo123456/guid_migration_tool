@@ -1,0 +1,108 @@
+{
+  "config": {
+    "old_pattern": "[A-Za-z0-9+/]{41}",
+    "std_pattern": "[0-9a-f]{32}",
+    "deterministic": false
+  },
+  "summary": {
+    "root": "C:\\Users\\shizhb\\WorkBuddy\\2026-08-11-18-20-25\\guid_migration_tool\\test_project\\Assets",
+    "file_count": 12,
+    "old_guid_count": 7,
+    "def_count": 6,
+    "orphan_count": 1,
+    "duplicate_def": 1,
+    "new_guid_unique": true,
+    "collision_with_std": false,
+    "deterministic": false,
+    "old_pattern": "[A-Za-z0-9+/]{41}",
+    "std_pattern": "[0-9a-f]{32}"
+  },
+  "mapping": {
+    "5AV6+SC5EGFvVE9r/tcpTWfLfKfZCfTOWSOopjA9w": "8a0bf1d37e7c60367c28108f178b9f72",
+    "ElxwEeG6faOcRrczOLZ2ZkU9oGn2PtxwgAsqpaJvD": "064a73959ce6abf3e6b38d918763be9f",
+    "SJ593+zaszZACGT77e3Mw6LRfn+zUTSyUeFw16ivq": "97f9fed36ecedd35730a8b09d9ff5643",
+    "b7VZZztLKFjWHrcp31nW336KHF2KQvQmmEnIWa5Ni": "97929109f26822da2bba612ec1846369",
+    "e3Yu9XU0BD3rVr99M3qs5zASLQ4EO6DagbKY5xEzW": "7e87c103cfe29a995d1e2ac7514671dd",
+    "r1pFEFJ1N3C3htUuoykQbwMqgJrpkk2ztYSTQgNhz": "409430b9e9fee779742b8cd4f8302610",
+    "w1ZUK8axLn5KqY//1e55Wg4YGzSvn1IHs60Y/zLeS": "77c81c32f667fde3d4db835cbfd4f5df"
+  },
+  "records": [
+    {
+      "old": "5AV6+SC5EGFvVE9r/tcpTWfLfKfZCfTOWSOopjA9w",
+      "new": "8a0bf1d37e7c60367c28108f178b9f72",
+      "def_sites": [],
+      "ref_sites": [
+        "test_project/Assets\\E\\Orphan.asset"
+      ],
+      "flags": [
+        "ORPHAN"
+      ]
+    },
+    {
+      "old": "ElxwEeG6faOcRrczOLZ2ZkU9oGn2PtxwgAsqpaJvD",
+      "new": "064a73959ce6abf3e6b38d918763be9f",
+      "def_sites": [
+        "test_project/Assets\\C\\S.unity.meta"
+      ],
+      "ref_sites": [],
+      "flags": []
+    },
+    {
+      "old": "SJ593+zaszZACGT77e3Mw6LRfn+zUTSyUeFw16ivq",
+      "new": "97f9fed36ecedd35730a8b09d9ff5643",
+      "def_sites": [
+        "test_project/Assets\\A\\M2.mat.meta"
+      ],
+      "ref_sites": [
+        "test_project/Assets\\B\\P1.prefab"
+      ],
+      "flags": []
+    },
+    {
+      "old": "b7VZZztLKFjWHrcp31nW336KHF2KQvQmmEnIWa5Ni",
+      "new": "97929109f26822da2bba612ec1846369",
+      "def_sites": [
+        "test_project/Assets\\C\\MyScript.cs.meta"
+      ],
+      "ref_sites": [
+        "test_project/Assets\\C\\S.unity"
+      ],
+      "flags": []
+    },
+    {
+      "old": "e3Yu9XU0BD3rVr99M3qs5zASLQ4EO6DagbKY5xEzW",
+      "new": "7e87c103cfe29a995d1e2ac7514671dd",
+      "def_sites": [
+        "test_project/Assets\\A\\M1.mat.meta"
+      ],
+      "ref_sites": [
+        "test_project/Assets\\B\\P1.prefab",
+        "test_project/Assets\\C\\S.unity"
+      ],
+      "flags": []
+    },
+    {
+      "old": "r1pFEFJ1N3C3htUuoykQbwMqgJrpkk2ztYSTQgNhz",
+      "new": "409430b9e9fee779742b8cd4f8302610",
+      "def_sites": [
+        "test_project/Assets\\D\\Dup1.prefab.meta",
+        "test_project/Assets\\D\\Dup2.prefab.meta"
+      ],
+      "ref_sites": [],
+      "flags": [
+        "DUPLICATE_DEF"
+      ]
+    },
+    {
+      "old": "w1ZUK8axLn5KqY//1e55Wg4YGzSvn1IHs60Y/zLeS",
+      "new": "77c81c32f667fde3d4db835cbfd4f5df",
+      "def_sites": [
+        "test_project/Assets\\B\\P1.prefab.meta"
+      ],
+      "ref_sites": [
+        "test_project/Assets\\C\\S.unity"
+      ],
+      "flags": []
+    }
+  ]
+}

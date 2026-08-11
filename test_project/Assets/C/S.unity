@@ -1,0 +1,4 @@
+%YAML 1.1
+mat: {fileID: 2100000, guid: 7e87c103cfe29a995d1e2ac7514671dd, type: 2}
+prefab: {fileID: 1000000, guid: 77c81c32f667fde3d4db835cbfd4f5df, type: 3}
+script: {fileID: 11500000, guid: 97929109f26822da2bba612ec1846369, type: 3}
